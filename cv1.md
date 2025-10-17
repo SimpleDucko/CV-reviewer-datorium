@@ -1,0 +1,5 @@
+The score of CV1 - 10 
+ Summary - Jordan Smith CV does not meet the requirements for a Tailor position. While demonstrating good soft skills such as communication, time management, and a willingness to learn, there is no evidence of tailoring, sewing, or garment construction experience. The candidate is seeking an entry-level customer-facing or support role, which is not aligned with the skilled trade required. 
+ Strengths - ['Strong verbal communication skills', 'Excellent time management and reliability', 'Willingness to learn and take on new challenges'] 
+ Missing requirements - ['Proven tailoring or sewing experience', 'Ability to work with various fabrics and techniques', 'Solid understanding of fabrics and garment construction', 'Experience taking measurements and fitting garments', 'Skills in sewing, altering, and repairing clothing', 'Knowledge of maintaining sewing equipment'] 
+ Match - not a match

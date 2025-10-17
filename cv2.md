@@ -1,0 +1,5 @@
+The score of CV2 - 10 
+ Summary - Rebecca Taylor has extensive experience in customer service, retail, and hospitality, demonstrating strong communication, time management, and organisational skills. However, her CV lacks any direct experience or mention of tailoring, sewing, or garment alteration, which are core requirements for the Tailor position. While she possesses good transferable soft skills, the fundamental technical skills for the role are absent. 
+ Strengths - ['Excellent customer service and communication skills', 'Proven time-management and organisational abilities', 'Demonstrated attention to detail in previous roles (e.g., maintaining clean workspace, stock levels)', 'Reliable and hardworking individual'] 
+ Missing requirements - ['Proven tailoring or sewing experience', 'Ability to work with various fabrics and techniques', 'Experience taking measurements and fitting garments to clients', 'Knowledge of garment construction', 'Experience advising customers on suitable adjustments or designs', 'Experience maintaining sewing equipment'] 
+ Match - not a match

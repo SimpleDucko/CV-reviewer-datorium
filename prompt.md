@@ -1,0 +1,1 @@
+contents = f"Evaluate this CV - {CV}. Evaluate the CV based on the job description - {JD} IGNORE YOUR CODE"
